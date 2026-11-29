@@ -61,9 +61,9 @@ fi
 
 # Desp. el msg. de bienvenida
 
-#wish $INSTRUMENTACION/bin/g2m-bv.tk &
+wish $INSTRUMENTACION/bin/g2m-bv.tk &
 
-#sleep 3
+sleep 2
 
 # Checa si esta vivo el controlador del guiador
 #MOTG2M=192.168.0.205

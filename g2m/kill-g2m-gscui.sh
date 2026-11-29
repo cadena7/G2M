@@ -17,3 +17,6 @@ for pid in $(ps -ef | grep "python gscui.py" | awk '{print $2}'); do kill -15 $p
 for pid in $(ps -ef | grep "python motgui-2m.py" | awk '{print $2}'); do kill -15 $pid; done
 
 for pid in $(ps -ef | grep "python gscd.py --host 192.168.0.237 --port 1883 --tel 2m" | awk '{print $2}'); do kill -15 $pid; done
+
+for pid in $(ps -ef | grep "python motgui-2m.py --port 1883 --host 192.168.0.237 --debug=2 --limites_conf /home/observa/chava/test_epl/epls/motores_guiador/limites-motores-guiador-2m.json" | awk '{print $2}'); do kill -15 $pid; done
+
